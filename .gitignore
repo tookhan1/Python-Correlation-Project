@@ -1,0 +1,13 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python virtual environments & bytecode caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets & OS clutter
+.env
+.DS_Store
+Thumbs.db
