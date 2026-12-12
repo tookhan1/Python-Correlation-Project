@@ -1,32 +1,22 @@
-# Python-Correlation-Project
-This is a Python project analyzing and visualizing the coorelation between movies and their various statistics
+# Movie Industry Box Office Correlation Analysis
 
+An exploratory data analysis (EDA) project using Python to evaluate which production and audience factors—such as production budget, IMDb user votes, critic scores, and runtime—correlate most strongly with theatrical gross earnings across 7,668 films released between 1980 and 2020.
 
-# Python Competency
-## Here is what my project will demonstrate:
+## Key Findings
+* **Production Budget is the strongest financial driver:** Budget exhibits a strong positive linear correlation with gross box office revenue ($r \approx 0.74$), confirming that higher studio investment generally scales with wider theatrical returns.
+* **Audience Engagement tracks closely with revenue:** IMDb user vote count shows a strong positive correlation with gross earnings ($r \approx 0.61$), acting as a reliable proxy for mainstream audience reach.
+* **Critical Score has minimal impact on box office:** IMDb rating (`score`) shows a weak correlation with gross revenue ($r \approx 0.22$), indicating that critical acclaim alone does not drive commercial box office performance.
 
-* Acquire the prerequisite Python skills to implement specific applications of - Machine Learning, Web Development, etc..
-* Evaluating primitive types in python: type()
-* Declaring variables and variable declaration conventions: =
-* Math Operators and string concatenation: (+ , - , * , /,%)
-* IF and WHILE statements with conditional operators: (==, >, >=, break)
-* Data collections - Lists: ([ ], append(), insert(), del, pop(), len(), sort())
-* Data collections - Dictionaries: ({ },[ ], insert(), del, clear(), keys(), values())
-* Declaring functions: def, return
-* Automating with FOR loops: for, in
+## Data Cleaning & Methodology
+* **Missing Value Handling:** Rather than imputing missing financial fields with `$0` (which artificially distorts linear correlation), rows missing `budget` or `gross` were excluded from financial correlation calculations while preserving the full dataset for non-financial distributions.
+* **Feature Standardization:** Extracted standardized release years from inconsistent date strings (`released`) and cast financial and vote metrics to appropriate integer types.
+* **Statistical & Visual Analysis:** Built a Pearson correlation matrix, Seaborn heatmap, and linear regression plots to validate relationships and identify outliers.
 
-* Reading csv files with Pandas
-* Basic DataFrame and Series Functions 
-* Indexing and selecting data from a Pandas DataFrame
-* Formatting DataFrame data
+## Tech Stack
+* **Language:** Python 3
+* **Libraries:** Pandas, NumPy, Seaborn, Matplotlib
+* **Environment:** Jupyter Notebook
 
-* Group large amounts of data with Groupby
-* Create spreadsheet-style pivot tables as a DataFrame
-* Merge multiple data sources into a DataFrame
-* Create custom functions to manipulate large amounts of data
-
-* Prepare and aggregate data for visualizations
-* Create basic charts with Matplotib. 
-* Plot data directly from a DataFrame with Pandas Plotting
-* Visualize statistical insights with Seaborn
-* Format graphs for specific applications
+## Repository Structure
+* `Movie_Correlation_Project.ipynb` — Full data cleaning, statistical correlation analysis, and visualizations.
+* `data/movies.csv` — Source dataset (1980–2020 film metadata and financials).
