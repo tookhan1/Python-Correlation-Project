@@ -19,5 +19,5 @@ An exploratory data analysis (EDA) project using Python to evaluate which produc
 * **Environment:** Jupyter Notebook
 
 ## Repository Structure
-* `Movie_Correlation_Project.ipynb` — Full data cleaning, statistical correlation analysis, and visualizations.
-* `data/movies.csv` — Source dataset (1980–2020 film metadata and financials).
+* `Python - Correlation Project.ipynb` — Full data cleaning, statistical correlation analysis, and visualizations.
+* `movies.csv` — Source dataset (1980–2020 film metadata and financials).
