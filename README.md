@@ -6,6 +6,7 @@ An exploratory data analysis (EDA) project using Python to evaluate which produc
 * **Production Budget is the strongest financial driver:** Budget exhibits a strong positive linear correlation with gross box office revenue ($r \approx 0.74$), confirming that higher studio investment generally scales with wider theatrical returns.
 * **Audience Engagement tracks closely with revenue:** IMDb user vote count shows a strong positive correlation with gross earnings ($r \approx 0.61$), acting as a reliable proxy for mainstream audience reach.
 * **Critical Score has minimal impact on box office:** IMDb rating (`score`) shows a weak correlation with gross revenue ($r \approx 0.22$), indicating that critical acclaim alone does not drive commercial box office performance.
+* * **Scale vs. Efficiency diverges across genres:** While Action and Animation lead in median gross revenue due to larger production budgets, Horror consistently delivers the highest median percentage return on investment (ROI) relative to production cost.
 
 ## Data Cleaning & Methodology
 * **Missing Value Handling:** Rather than imputing missing financial fields with `$0` (which artificially distorts linear correlation), rows missing `budget` or `gross` were excluded from financial correlation calculations while preserving the full dataset for non-financial distributions.
